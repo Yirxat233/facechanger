@@ -1,0 +1,37 @@
+# ═══════════════════════════════════════════════════════
+# FaceChanger 依赖清单
+# Python 3.10 / 3.11 (推荐 3.10，兼容性最佳)
+# ═══════════════════════════════════════════════════════
+
+# ── GUI 框架 ──────────────────────────────────────────
+PyQt5>=5.15.0
+
+# ── AI 引擎（FaceFusion 核心依赖）────────────────────
+# GPU 加速：当前版本只保留 NVIDIA CUDA；其他显卡自动回退 CPU，不额外安装运行时。
+#   NVIDIA 显卡 → onnxruntime-gpu       (CUDA，速度最快)
+onnx>=1.14.0
+onnxruntime-gpu>=1.23.0
+
+# PyTorch (CUDA 12.4 版本)
+# 如果 pip 源中找不到，从官网安装：
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+torch>=2.4.0
+torchvision>=0.19.0
+
+# ── 图像/视频处理 ────────────────────────────────────
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# ── 模型下载工具 ─────────────────────────────────────
+requests>=2.28.0
+
+# ── 人脸检测 ─────────────────────────────────────────
+insightface>=0.7.3
+
+# ── FaceFusion 本体 ──────────────────────────────────
+# 建议直接 git clone facefusion 到项目目录，而非 pip install
+# git clone https://github.com/facefusion/facefusion.git
+
+# ── 打包工具（开发时用，不分发给用户）────────────────
+# pyinstaller>=6.0.0
