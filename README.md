@@ -4,6 +4,18 @@
 
 当前处于发布前测试阶段。原 FaceFusion 引擎及模型环境已恢复，自动检查覆盖界面初始化、参数传递、进程取消及错误处理；用户真实素材的完整推理、画质、长视频和其他设备的 Web 访问仍需按 [TESTING.md](TESTING.md) 验证。源码仓库不包含 FaceFusion、模型、Python 环境或测试人脸素材。
 
+## 实际运行截图
+
+以下截图于 2026-11-29 在桌面客户端中直接截取。演示使用 [FaceFusion 官方测试素材](https://github.com/facefusion/facefusion-assets/releases/tag/examples-3.0.0)，原始测试图片和视频保留在本地。
+
+| 主界面 | 素材加载 |
+| --- | --- |
+| ![FaceChanger 主界面](assets/screenshots/01-workspace.png) | ![目标视频与源人脸加载](assets/screenshots/02-inputs.png) |
+| 实际换脸预览 | 高级参数 |
+| ![官方样例单帧换脸结果](assets/screenshots/03-preview-result.png) | ![遮罩、修复与特征控制](assets/screenshots/04-advanced-parameters.png) |
+
+本轮重新运行的 33 项回归测试及桌面、FaceFusion CLI、Gradio 适配检查全部通过，官方样例的真实单帧换脸已完成。测试环境、验证范围与结果见 [测试记录](docs/test-report-2026-11-29.md)。
+
 ## 使用前准备
 
 - Windows；现有依赖清单建议使用 Python 3.10 或 3.11。
